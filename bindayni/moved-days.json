@@ -182,6 +182,54 @@
       ],
       "source": "https://www.lisburncastlereagh.gov.uk/w/holiday-collection-arrangements-winter-2026",
       "note": "Kerbie and wheelie boxes; the food caddy moves with them (Warren's call, 8 Nov: the notice moves box collections and says nothing on the caddy)"
+    },
+    {
+      "council": "belfast",
+      "from": "2026-12-25",
+      "to": "2026-12-19",
+      "bins": [
+        "general",
+        "recycling",
+        "garden",
+        "glass",
+        "food"
+      ],
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Bin collections, Christmas/New Year (council holiday page, updated 9 Nov 2026); Mon 28 Dec and Thu 31 Dec as normal"
+    },
+    {
+      "council": "belfast",
+      "from": "2027-01-01",
+      "to": "2027-01-02",
+      "bins": [
+        "general",
+        "recycling",
+        "garden",
+        "glass",
+        "food"
+      ],
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Bin collections, Christmas/New Year (council holiday page, updated 9 Nov 2026); Mon 28 Dec and Thu 31 Dec as normal"
+    },
+    {
+      "council": "belfast",
+      "from": "2026-12-25",
+      "to": "2026-12-27",
+      "bins": [
+        "boxes"
+      ],
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Kerbside recycling boxes by Bryson, Christmas/New Year (council holiday page, updated 9 Nov 2026)"
+    },
+    {
+      "council": "belfast",
+      "from": "2027-01-01",
+      "to": "2027-01-02",
+      "bins": [
+        "boxes"
+      ],
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Kerbside recycling boxes by Bryson, Christmas/New Year (council holiday page, updated 9 Nov 2026)"
     }
   ]
 }
