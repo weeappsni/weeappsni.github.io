@@ -1,5 +1,5 @@
 {
-  "about": "Bin collections Northern Ireland councils have announced as moved, read by the BinDayNI app. Each entry links to the council's own notice.",
+  "about": "Bin collections Northern Ireland councils have announced as moved, and the holiday opening hours they have published for their recycling centres, read by the BinDayNI app. Each entry links to the council's own notice.",
   "moves": [
     {
       "council": "lisburn-castlereagh",
@@ -866,6 +866,659 @@
       "to": "2027-01-02",
       "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
       "note": "New Year's Day collections on Sat 2 Jan"
+    }
+  ],
+  "centreDays": [
+    {
+      "council": "belfast",
+      "centres": [
+        "Alexandra Park Avenue Recycling Centre",
+        "Blackstaff Way Recycling Centre",
+        "Ormeau Recycling Centre",
+        "Palmerston Road Recycling Centre",
+        "Agnes Street Civic Amenity Site",
+        "Springfield Avenue Civic Amenity Site",
+        "Cregagh Road Civic Amenity Site"
+      ],
+      "date": "2026-12-24",
+      "hours": "as normal",
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Thu 24 Dec: open as normal (all 7 centres)"
+    },
+    {
+      "council": "belfast",
+      "centres": [
+        "Alexandra Park Avenue Recycling Centre",
+        "Blackstaff Way Recycling Centre",
+        "Ormeau Recycling Centre",
+        "Palmerston Road Recycling Centre",
+        "Agnes Street Civic Amenity Site",
+        "Springfield Avenue Civic Amenity Site",
+        "Cregagh Road Civic Amenity Site"
+      ],
+      "date": "2026-12-25",
+      "hours": null,
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Fri 25 Dec: closed (all 7 centres)"
+    },
+    {
+      "council": "belfast",
+      "centres": [
+        "Alexandra Park Avenue Recycling Centre",
+        "Blackstaff Way Recycling Centre",
+        "Ormeau Recycling Centre",
+        "Palmerston Road Recycling Centre",
+        "Agnes Street Civic Amenity Site",
+        "Springfield Avenue Civic Amenity Site",
+        "Cregagh Road Civic Amenity Site"
+      ],
+      "date": "2026-12-26",
+      "hours": null,
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Sat 26 Dec: closed (all 7 centres)"
+    },
+    {
+      "council": "belfast",
+      "centres": [
+        "Alexandra Park Avenue Recycling Centre",
+        "Blackstaff Way Recycling Centre",
+        "Ormeau Recycling Centre",
+        "Palmerston Road Recycling Centre",
+        "Agnes Street Civic Amenity Site",
+        "Springfield Avenue Civic Amenity Site",
+        "Cregagh Road Civic Amenity Site"
+      ],
+      "date": "2026-12-28",
+      "hours": "as normal",
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Mon 28 Dec: open as normal (all 7 centres)"
+    },
+    {
+      "council": "belfast",
+      "centres": [
+        "Alexandra Park Avenue Recycling Centre",
+        "Blackstaff Way Recycling Centre",
+        "Ormeau Recycling Centre",
+        "Palmerston Road Recycling Centre",
+        "Agnes Street Civic Amenity Site",
+        "Springfield Avenue Civic Amenity Site",
+        "Cregagh Road Civic Amenity Site"
+      ],
+      "date": "2027-01-01",
+      "hours": null,
+      "source": "https://www.belfastcity.gov.uk/council/holiday-arrangements",
+      "note": "Fri 1 Jan: closed (all 7 centres)"
+    },
+    {
+      "council": "lisburn-castlereagh",
+      "centres": [
+        "Carryduff Household Recycling Centre",
+        "Drumlough Household Recycling Centre",
+        "The Cutts Household Recycling Centre"
+      ],
+      "date": "2026-12-24",
+      "hours": "9am–3pm",
+      "source": "https://www.lisburncastlereagh.gov.uk/w/holiday-collection-arrangements-winter-2026",
+      "note": "Thu 24 Dec: 9am–3pm (all 3 centres)"
+    },
+    {
+      "council": "lisburn-castlereagh",
+      "centres": [
+        "Carryduff Household Recycling Centre",
+        "Drumlough Household Recycling Centre",
+        "The Cutts Household Recycling Centre"
+      ],
+      "date": "2026-12-25",
+      "hours": null,
+      "source": "https://www.lisburncastlereagh.gov.uk/w/holiday-collection-arrangements-winter-2026",
+      "note": "Fri 25 Dec: closed (all 3 centres)"
+    },
+    {
+      "council": "lisburn-castlereagh",
+      "centres": [
+        "Carryduff Household Recycling Centre",
+        "Drumlough Household Recycling Centre",
+        "The Cutts Household Recycling Centre"
+      ],
+      "date": "2026-12-26",
+      "hours": null,
+      "source": "https://www.lisburncastlereagh.gov.uk/w/holiday-collection-arrangements-winter-2026",
+      "note": "Sat 26 Dec: closed (all 3 centres)"
+    },
+    {
+      "council": "lisburn-castlereagh",
+      "centres": [
+        "Carryduff Household Recycling Centre",
+        "Drumlough Household Recycling Centre",
+        "The Cutts Household Recycling Centre"
+      ],
+      "date": "2026-12-28",
+      "hours": "9am–3pm",
+      "source": "https://www.lisburncastlereagh.gov.uk/w/holiday-collection-arrangements-winter-2026",
+      "note": "Mon 28 Dec: 9am–3pm (all 3 centres)"
+    },
+    {
+      "council": "lisburn-castlereagh",
+      "centres": [
+        "Carryduff Household Recycling Centre",
+        "Drumlough Household Recycling Centre",
+        "The Cutts Household Recycling Centre"
+      ],
+      "date": "2026-12-31",
+      "hours": "9am–3pm",
+      "source": "https://www.lisburncastlereagh.gov.uk/w/holiday-collection-arrangements-winter-2026",
+      "note": "Thu 31 Dec: 9am–3pm (all 3 centres)"
+    },
+    {
+      "council": "lisburn-castlereagh",
+      "centres": [
+        "Carryduff Household Recycling Centre",
+        "Drumlough Household Recycling Centre",
+        "The Cutts Household Recycling Centre"
+      ],
+      "date": "2027-01-01",
+      "hours": null,
+      "source": "https://www.lisburncastlereagh.gov.uk/w/holiday-collection-arrangements-winter-2026",
+      "note": "Fri 1 Jan: closed (all 3 centres)"
+    },
+    {
+      "council": "mid-east-antrim",
+      "centres": [
+        "Waveney Road Household Recycling Centre",
+        "Sullatober Household Recycling Centre",
+        "Redlands Household Recycling Centre",
+        "Larne South Household Recycling Centre"
+      ],
+      "date": "2026-12-24",
+      "hours": "9am–2pm",
+      "source": "https://www.midandeastantrim.gov.uk/resident/waste-recycling/household-recycling-centres",
+      "note": "Thu 24 Dec: 9am–2pm"
+    },
+    {
+      "council": "mid-east-antrim",
+      "centres": [
+        "Waveney Road Household Recycling Centre",
+        "Sullatober Household Recycling Centre",
+        "Redlands Household Recycling Centre",
+        "Larne South Household Recycling Centre",
+        "Glenarm Household Recycling Centre"
+      ],
+      "date": "2026-12-25",
+      "hours": null,
+      "source": "https://www.midandeastantrim.gov.uk/resident/waste-recycling/household-recycling-centres",
+      "note": "Fri 25 Dec: closed (all 5 centres)"
+    },
+    {
+      "council": "mid-east-antrim",
+      "centres": [
+        "Waveney Road Household Recycling Centre",
+        "Sullatober Household Recycling Centre",
+        "Redlands Household Recycling Centre",
+        "Larne South Household Recycling Centre",
+        "Glenarm Household Recycling Centre"
+      ],
+      "date": "2026-12-26",
+      "hours": null,
+      "source": "https://www.midandeastantrim.gov.uk/resident/waste-recycling/household-recycling-centres",
+      "note": "Sat 26 Dec: closed (all 5 centres)"
+    },
+    {
+      "council": "mid-east-antrim",
+      "centres": [
+        "Waveney Road Household Recycling Centre",
+        "Sullatober Household Recycling Centre",
+        "Redlands Household Recycling Centre",
+        "Larne South Household Recycling Centre",
+        "Glenarm Household Recycling Centre"
+      ],
+      "date": "2027-01-01",
+      "hours": null,
+      "source": "https://www.midandeastantrim.gov.uk/resident/waste-recycling/household-recycling-centres",
+      "note": "Fri 1 Jan: closed (all 5 centres)"
+    },
+    {
+      "council": "ards-north-down",
+      "centres": [
+        "Balloo (Bangor) Household Recycling Centre",
+        "Newtownards Household Recycling Centre",
+        "Comber Household Recycling Centre",
+        "Holywood Household Recycling Centre",
+        "Kircubbin Household Recycling Centre",
+        "Ballygowan Household Recycling Centre",
+        "Donaghadee Household Recycling Centre",
+        "Millisle Household Recycling Centre",
+        "Portaferry Household Recycling Centre"
+      ],
+      "date": "2026-12-24",
+      "hours": null,
+      "source": "https://www.ardsandnorthdown.gov.uk/article/1594/Holiday-bin-collection-arrangements",
+      "note": "Thu 24 Dec: closed (all 9 centres)"
+    },
+    {
+      "council": "ards-north-down",
+      "centres": [
+        "Balloo (Bangor) Household Recycling Centre",
+        "Newtownards Household Recycling Centre",
+        "Comber Household Recycling Centre",
+        "Holywood Household Recycling Centre",
+        "Kircubbin Household Recycling Centre",
+        "Ballygowan Household Recycling Centre",
+        "Donaghadee Household Recycling Centre",
+        "Millisle Household Recycling Centre",
+        "Portaferry Household Recycling Centre"
+      ],
+      "date": "2026-12-25",
+      "hours": null,
+      "source": "https://www.ardsandnorthdown.gov.uk/article/1594/Holiday-bin-collection-arrangements",
+      "note": "Fri 25 Dec: closed (all 9 centres)"
+    },
+    {
+      "council": "ards-north-down",
+      "centres": [
+        "Balloo (Bangor) Household Recycling Centre",
+        "Newtownards Household Recycling Centre",
+        "Comber Household Recycling Centre",
+        "Holywood Household Recycling Centre",
+        "Kircubbin Household Recycling Centre",
+        "Ballygowan Household Recycling Centre",
+        "Donaghadee Household Recycling Centre",
+        "Millisle Household Recycling Centre",
+        "Portaferry Household Recycling Centre"
+      ],
+      "date": "2026-12-26",
+      "hours": null,
+      "source": "https://www.ardsandnorthdown.gov.uk/article/1594/Holiday-bin-collection-arrangements",
+      "note": "Sat 26 Dec: closed (all 9 centres)"
+    },
+    {
+      "council": "ards-north-down",
+      "centres": [
+        "Balloo (Bangor) Household Recycling Centre",
+        "Newtownards Household Recycling Centre",
+        "Comber Household Recycling Centre",
+        "Holywood Household Recycling Centre",
+        "Kircubbin Household Recycling Centre",
+        "Ballygowan Household Recycling Centre",
+        "Donaghadee Household Recycling Centre",
+        "Millisle Household Recycling Centre",
+        "Portaferry Household Recycling Centre"
+      ],
+      "date": "2027-01-01",
+      "hours": null,
+      "source": "https://www.ardsandnorthdown.gov.uk/article/1594/Holiday-bin-collection-arrangements",
+      "note": "Fri 1 Jan: closed (all 9 centres)"
+    },
+    {
+      "council": "mid-ulster",
+      "centres": [
+        "Magherafelt Recycling Centre",
+        "Cookstown Recycling Centre",
+        "Drumcoo Recycling Centre",
+        "Maghera Recycling Centre",
+        "Coalisland Recycling Centre",
+        "Moneymore Recycling Centre",
+        "Castledawson Recycling Centre",
+        "Draperstown Recycling Centre",
+        "Fivemiletown Recycling Centre",
+        "Tullyvar Recycling Centre",
+        "Ballymacombs Recycling Centre"
+      ],
+      "date": "2026-12-25",
+      "hours": null,
+      "source": "https://www.midulstercouncil.org/resident/holiday-arrangements",
+      "note": "Fri 25 Dec: closed (all 11 centres)"
+    },
+    {
+      "council": "mid-ulster",
+      "centres": [
+        "Magherafelt Recycling Centre",
+        "Cookstown Recycling Centre",
+        "Drumcoo Recycling Centre",
+        "Maghera Recycling Centre",
+        "Coalisland Recycling Centre",
+        "Moneymore Recycling Centre",
+        "Castledawson Recycling Centre",
+        "Draperstown Recycling Centre",
+        "Fivemiletown Recycling Centre",
+        "Tullyvar Recycling Centre",
+        "Ballymacombs Recycling Centre"
+      ],
+      "date": "2026-12-26",
+      "hours": null,
+      "source": "https://www.midulstercouncil.org/resident/holiday-arrangements",
+      "note": "Sat 26 Dec: closed (all 11 centres)"
+    },
+    {
+      "council": "mid-ulster",
+      "centres": [
+        "Magherafelt Recycling Centre",
+        "Cookstown Recycling Centre",
+        "Drumcoo Recycling Centre",
+        "Maghera Recycling Centre",
+        "Coalisland Recycling Centre",
+        "Moneymore Recycling Centre",
+        "Castledawson Recycling Centre",
+        "Draperstown Recycling Centre",
+        "Fivemiletown Recycling Centre",
+        "Tullyvar Recycling Centre",
+        "Ballymacombs Recycling Centre"
+      ],
+      "date": "2027-01-01",
+      "hours": null,
+      "source": "https://www.midulstercouncil.org/resident/holiday-arrangements",
+      "note": "Fri 1 Jan: closed (all 11 centres)"
+    },
+    {
+      "council": "armagh-banbridge-craigavon",
+      "centres": [
+        "New Line Recycling Centre (Lurgan)",
+        "Fairgreen Recycling Centre (Portadown)",
+        "Banbridge Recycling Centre",
+        "Dromore Recycling Centre",
+        "Rathfriland Recycling Centre",
+        "Armagh Recycling Centre",
+        "Keady Recycling Centre",
+        "Markethill Recycling Centre",
+        "Tandragee Recycling Centre"
+      ],
+      "date": "2026-12-24",
+      "hours": null,
+      "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
+      "note": "Thu 24 Dec: closed (all 9 centres)"
+    },
+    {
+      "council": "armagh-banbridge-craigavon",
+      "centres": [
+        "New Line Recycling Centre (Lurgan)",
+        "Fairgreen Recycling Centre (Portadown)",
+        "Banbridge Recycling Centre",
+        "Dromore Recycling Centre",
+        "Rathfriland Recycling Centre",
+        "Armagh Recycling Centre",
+        "Keady Recycling Centre",
+        "Markethill Recycling Centre",
+        "Tandragee Recycling Centre"
+      ],
+      "date": "2026-12-25",
+      "hours": null,
+      "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
+      "note": "Fri 25 Dec: closed (all 9 centres)"
+    },
+    {
+      "council": "armagh-banbridge-craigavon",
+      "centres": [
+        "New Line Recycling Centre (Lurgan)",
+        "Fairgreen Recycling Centre (Portadown)",
+        "Banbridge Recycling Centre",
+        "Dromore Recycling Centre",
+        "Rathfriland Recycling Centre",
+        "Armagh Recycling Centre",
+        "Keady Recycling Centre",
+        "Markethill Recycling Centre",
+        "Tandragee Recycling Centre"
+      ],
+      "date": "2026-12-26",
+      "hours": null,
+      "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
+      "note": "Sat 26 Dec: closed (all 9 centres)"
+    },
+    {
+      "council": "armagh-banbridge-craigavon",
+      "centres": [
+        "New Line Recycling Centre (Lurgan)",
+        "Fairgreen Recycling Centre (Portadown)",
+        "Banbridge Recycling Centre",
+        "Dromore Recycling Centre",
+        "Rathfriland Recycling Centre",
+        "Armagh Recycling Centre"
+      ],
+      "date": "2026-12-28",
+      "hours": "as normal",
+      "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
+      "note": "Mon 28 Dec: open as normal"
+    },
+    {
+      "council": "armagh-banbridge-craigavon",
+      "centres": [
+        "Keady Recycling Centre",
+        "Markethill Recycling Centre",
+        "Tandragee Recycling Centre"
+      ],
+      "date": "2026-12-28",
+      "hours": null,
+      "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
+      "note": "Mon 28 Dec: closed"
+    },
+    {
+      "council": "armagh-banbridge-craigavon",
+      "centres": [
+        "New Line Recycling Centre (Lurgan)",
+        "Fairgreen Recycling Centre (Portadown)",
+        "Banbridge Recycling Centre",
+        "Dromore Recycling Centre",
+        "Rathfriland Recycling Centre",
+        "Armagh Recycling Centre",
+        "Keady Recycling Centre",
+        "Markethill Recycling Centre",
+        "Tandragee Recycling Centre"
+      ],
+      "date": "2027-01-01",
+      "hours": null,
+      "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
+      "note": "Fri 1 Jan: closed (all 9 centres)"
+    },
+    {
+      "council": "armagh-banbridge-craigavon",
+      "centres": [
+        "New Line Recycling Centre (Lurgan)",
+        "Fairgreen Recycling Centre (Portadown)",
+        "Banbridge Recycling Centre",
+        "Dromore Recycling Centre",
+        "Rathfriland Recycling Centre",
+        "Armagh Recycling Centre",
+        "Keady Recycling Centre",
+        "Markethill Recycling Centre",
+        "Tandragee Recycling Centre"
+      ],
+      "date": "2027-01-02",
+      "hours": "as normal",
+      "source": "https://www.armaghbanbridgecraigavon.gov.uk/resident/holiday-collections/",
+      "note": "Sat 2 Jan: open as normal (all 9 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre"
+      ],
+      "date": "2026-12-08",
+      "hours": null,
+      "source": "https://www.newrymournedown.org/hrc",
+      "note": "Closed all day Tue 8 Dec, reopening as normal Wed 9 Dec"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Camlough Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-15",
+      "hours": null,
+      "source": "https://www.newrymournedown.org/hrc",
+      "note": "Closed all day Tue 15 Dec, reopening as normal Wed 16 Dec"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-24",
+      "hours": "9am–3pm",
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Thu 24 Dec: 9am–3pm (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-25",
+      "hours": null,
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Fri 25 Dec: closed (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-26",
+      "hours": null,
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Sat 26 Dec: closed (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-28",
+      "hours": "as normal",
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Mon 28 Dec: open as normal (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-29",
+      "hours": "as normal",
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Tue 29 Dec: open as normal (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-30",
+      "hours": "as normal",
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Wed 30 Dec: open as normal (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2026-12-31",
+      "hours": "as normal",
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Thu 31 Dec: open as normal (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2027-01-01",
+      "hours": null,
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Fri 1 Jan: closed (all 10 centres)"
+    },
+    {
+      "council": "newry-mourne-down",
+      "centres": [
+        "Ballynahinch Household Recycling Centre",
+        "Camlough Household Recycling Centre",
+        "Castlewellan Household Recycling Centre",
+        "Crossmaglen Household Recycling Centre",
+        "Downpatrick Household Recycling Centre",
+        "Hilltown Household Recycling Centre",
+        "Kilkeel Household Recycling Centre",
+        "Newry Household Recycling Centre",
+        "Newtownhamilton Household Recycling Centre",
+        "Warrenpoint Household Recycling Centre"
+      ],
+      "date": "2027-01-02",
+      "hours": "as normal",
+      "source": "https://www.newrymournedown.org/bin-collections-and-recycling",
+      "note": "Sat 2 Jan: open as normal (all 10 centres)"
     }
   ]
 }
